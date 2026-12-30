@@ -27,6 +27,7 @@ Até 4 contas do PokeIdle numa janela só, com sugestão de hunt, preço justo e
 - O PokeIdle é para maiores de 18 anos.
 
 ## Guias grátis
+- [Calculadora de shiny](https://grimorium-deck.pages.dev/guias/calculadora-shiny-pokeidle)
 - [Farm de pontos no PokeIdle](https://grimorium-deck.pages.dev/guias/farm-de-pontos-pokeidle)
 - [PokeIdle com 4 contas no mesmo PC](https://grimorium-deck.pages.dev/guias/pokeidle-varias-contas-no-mesmo-pc)
 - [Qual hunt farmar](https://grimorium-deck.pages.dev/guias/pokeidle-qual-hunt-farmar)
@@ -44,7 +45,7 @@ Up to 4 PokeIdle accounts in one Windows app, with hunt suggestions, fair price 
 
 It requires PokeIdle, an account (18+) and internet. Inside the game, the automations are PokeIdle's own, and most need its VIP. Optional point farming is against the Twitch and Kick terms.
 
-Guides: [multiple accounts](https://grimorium-deck.pages.dev/en/guides/pokeidle-multiple-accounts/) · [channel points](https://grimorium-deck.pages.dev/en/guides/pokeidle-channel-points/)
+Guides: [shiny calculator](https://grimorium-deck.pages.dev/en/guides/pokeidle-shiny-calculator/) · [best hunt](https://grimorium-deck.pages.dev/en/guides/pokeidle-best-hunt/) · [multiple accounts](https://grimorium-deck.pages.dev/en/guides/pokeidle-multiple-accounts/) · [channel points](https://grimorium-deck.pages.dev/en/guides/pokeidle-channel-points/)
 
 ## Español
 Hasta 4 cuentas de PokeIdle en una app para Windows, con sugerencia de hunts, precio justo y simulador de PvP. 7 días gratis y después un solo pago.
@@ -53,7 +54,7 @@ Hasta 4 cuentas de PokeIdle en una app para Windows, con sugerencia de hunts, pr
 
 Requiere PokeIdle, una cuenta (mayores de 18) e internet. Las automatizaciones dentro del juego son las de PokeIdle, y la mayoría pide su VIP. El farmeo opcional de puntos va contra los términos de Twitch y Kick.
 
-Guías: [varias cuentas](https://grimorium-deck.pages.dev/es/guias/pokeidle-varias-cuentas/) · [puntos](https://grimorium-deck.pages.dev/es/guias/farmear-puntos-pokeidle/)
+Guías: [calculadora de shiny](https://grimorium-deck.pages.dev/es/guias/calculadora-shiny-pokeidle/) · [mejor hunt](https://grimorium-deck.pages.dev/es/guias/pokeidle-mejor-hunt/) · [varias cuentas](https://grimorium-deck.pages.dev/es/guias/pokeidle-varias-cuentas/) · [puntos](https://grimorium-deck.pages.dev/es/guias/farmear-puntos-pokeidle/)
 
 ---
 
